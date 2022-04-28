@@ -1,9 +1,0 @@
-META/*
-ROOT/*
-IMAGES/*.map
-SYSTEM/*.prop
-SYSTEM/etc/vintf/*
-SYSTEM_EXT/*.prop
-SYSTEM_EXT/etc/vintf/*
-PRODUCT/*.prop
-PRODUCT/etc/vintf/*

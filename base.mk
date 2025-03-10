@@ -953,7 +953,7 @@ PRODUCT_COPY_FILES := \
     frameworks/native/data/etc/android.software.device_id_attestation.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.device_id_attestation.xml \
     frameworks/native/data/etc/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml
 
-CONCURRENT_CAMERA_NOT_SUPPORTED_PLATFORMS := blair pitti
+CONCURRENT_CAMERA_NOT_SUPPORTED_PLATFORMS := blair pitti volcano
 
 # XR platform currently do not support front camera, and concurrency of rear and front is also not supported
 ifeq ($(TARGET_DEFINES_XR_CONFIGURATION),true)
